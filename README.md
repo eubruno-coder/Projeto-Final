@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="AWS MODERNIZATION — LEGACY TO CLOUD-NATIVE" width="100%"></p>
+
 # ☁️ Projeto Final — Modernização de Arquitetura AWS
 
 > Projeto de arquitetura Cloud voltado à migração de uma aplicação legada para AWS, partindo de uma estratégia de lift-and-shift e avançando para uma arquitetura modernizada e conteinerizada.
@@ -25,7 +27,39 @@
 - [Roadmap](#roadmap)
 - [Status](#status)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Diagramas do projeto
+
+**Arquitetura atual**
+
+![Arquitetura atual](image1.png)
+
+**Arquitetura-alvo proposta**
+
+![Arquitetura proposta](image2.png)
+
+> A arquitetura AWS apresentada é uma proposta acadêmica documentada. Os diagramas não comprovam provisionamento ou operação dos serviços.
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart TB
+  U["Usuários"] --> DNS["Route 53"]
+  DNS --> EDGE["CloudFront + WAF"]
+  EDGE --> LB["Load Balancer"]
+  LB --> EKS["Amazon EKS · Kubernetes"]
+  EKS --> RDS["Amazon RDS · MySQL"]
+  EKS --> EFS["Amazon EFS"]
+  EKS --> CW["CloudWatch"]
+  RDS --> BK["AWS Backup"]
+```
+
+---
+
 
 ## Sobre o projeto
 
