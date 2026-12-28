@@ -9,6 +9,24 @@
 
 ---
 
+## Navegação
+
+- [Sobre o projeto](#sobre-o-projeto)
+- [Objetivos](#objetivos)
+- [Arquitetura atual](#arquitetura-atual)
+- [Arquitetura proposta](#arquitetura-proposta)
+- [Segurança](#seguranca)
+- [Alta disponibilidade e resiliência](#alta-disponibilidade-e-resiliencia)
+- [CI/CD](#cicd)
+- [Estimativa de custos](#estimativa-de-custos)
+- [Imagens e documentação](#imagens-e-documentacao)
+- [Apresentação](#apresentacao)
+- [Tecnologias e serviços](#tecnologias-e-servicos)
+- [Roadmap](#roadmap)
+- [Status](#status)
+
+---
+
 ## Sobre o projeto
 
 O **Projeto Final** documenta uma proposta de migração e modernização de uma arquitetura legada para serviços AWS. Trata-se de uma entrega de arquitetura e documentação: os diagramas representam a arquitetura-alvo, não uma infraestrutura AWS comprovadamente provisionada e em operação.
